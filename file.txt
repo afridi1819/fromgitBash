@@ -1,0 +1,4 @@
+this is the git bash 
+im using git bash to write the ubuntu 
+shell scripts
+
